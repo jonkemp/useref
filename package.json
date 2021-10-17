@@ -12,7 +12,7 @@
   "scripts": {
     "test": "mocha",
     "coverage": "nyc npm test && nyc report",
-    "coveralls": "nyc npm test && nyc report --reporter=text-lcov | coveralls"
+    "coveralls": "nyc npm test && nyc report --reporter=text-lcov"
   },
   "files": [
     "index.js",
