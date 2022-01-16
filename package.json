@@ -32,13 +32,13 @@
   "license": "MIT",
   "devDependencies": {
     "babel-eslint": "^10.0.3",
-    "chai": "^4.2.0",
-    "coveralls": "^3.0.9",
+    "chai": "^4.3.4",
+    "coveralls": "^3.1.1",
     "gulp": "^4.0.2",
     "gulp-eslint": "^6.0.0",
-    "gulp-mocha": "^7.0.2",
+    "gulp-mocha": "^8.0.0",
     "mocha": "*",
-    "nyc": "^15.0.0"
+    "nyc": "^15.1.0"
   },
   "repository": "jonkemp/useref"
 }
