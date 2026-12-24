@@ -273,3 +273,18 @@ describe('html-ref-replace', () => {
     });
   });
 });
+
+describe('same-line scripts', () => {
+  const scripts = '<script src="one.js"></script><script src="two.js"></script>  <script src="three.js"></script>';
+  const html = '<!-- build:js combined.js -->\n' + scripts + '\n<!-- endbuild -->';
+
+  it('collects all adjacent scripts in source order', () => {
+    const result = useRef(html);
+    expect(result[1].js['combined.js'].assets).to.eql(['one.js', 'two.js', 'three.js']);
+  });
+
+  it('keeps the original line intact for custom parsers', () => {
+    const result = useRef(html, { parseSourcePath: line => line === scripts ? 'custom.js' : null });
+    expect(result[1].js['combined.js'].assets).to.eql(['custom.js']);
+  });
+});
