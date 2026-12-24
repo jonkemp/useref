@@ -197,3 +197,12 @@ $ git commit -m "Commit message here [ci-skip]"
 
 **IMPORTANT**: By submitting a patch, you agree to allow the project owner to
 license your work under the same license as that used by the project.
+
+## Local checks
+
+Use Node.js 24 for development and run `npm ci`. The CI matrix also tests
+Node.js 22 and 26. The published parser has no runtime dependencies.
+
+- Run `npm run lint` and `npm test` before submitting a change.
+- Run `npm run watch` to rerun tests as files change.
+- Run `npm run coverage` for a local report or `npm run coveralls` to generate LCOV.
