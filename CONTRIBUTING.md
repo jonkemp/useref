@@ -205,4 +205,4 @@ Node.js 22 and 26. The published parser has no runtime dependencies.
 
 - Run `npm run lint` and `npm test` before submitting a change.
 - Run `npm run watch` to rerun tests as files change.
-- Run `npm run coverage` for a local report or `npm run coveralls` to generate LCOV.
+- Run `npm run coverage` for text, JSON and LCOV or `npm run coverage:gate` to enforce the [line thresholds](README.md#coverage).

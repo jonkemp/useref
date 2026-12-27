@@ -13,3 +13,4 @@ Use a current CI runtime (Node 22, 24 or 26) for development. The package's olde
 - Install with `npm ci --ignore-scripts`.
 - Run `npm run lint` for the entry point and library, then `npm test` for Mocha.
 - Review `CONTRIBUTING.md` before submitting changes. Target this fork's `master` branch for local maintenance.
+- Use `npm run coverage:gate` for the Mocha suite with coverage enforcement. Run `npm run test:coverage-gate` when changing the policy. Keep the `index.js` and `lib/**/*.js` inventory aligned with the published parser. See [Coverage](README.md#coverage).
