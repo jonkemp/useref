@@ -1,4 +1,4 @@
-# useref ![Build Status](https://github.com/jonkemp/useref/actions/workflows/main.yml/badge.svg?branch=master) [![Coverage Status](https://coveralls.io/repos/jonkemp/useref/badge.svg?branch=master&service=github)](https://coveralls.io/github/jonkemp/useref?branch=master)
+# useref ![Build Status](https://github.com/jonkemp/useref/actions/workflows/main.yml/badge.svg?branch=master)
 
 [![NPM](https://nodei.co/npm/useref.png?downloads=true)](https://nodei.co/npm/useref/)
 
@@ -221,3 +221,24 @@ See the [CONTRIBUTING Guidelines](https://github.com/jonkemp/useref/blob/master/
 ## License
 
 MIT © [Jonathan Kemp](http://jonkemp.com)
+
+## Coverage
+
+The production inventory is `index.js` and every JavaScript file under
+`lib/`, including unimported modules. The overall floor is 326/330 lines,
+measured on `1eb31f6`. Changed lines are pooled across files.
+
+Use Node 24 and a full Git checkout. Run `npm run coverage:gate` to
+collect c8 coverage and check the overall floor plus 80% of changed
+code lines. The changed-line calculation excludes blank lines, comments
+and lines containing only grouping delimiters, commas or semicolons.
+Zero eligible changes shows N/A. Branches, functions and statements are
+reported for context. Use `npm run coverage` for reporting alone and
+`npm run test:coverage-gate` for the policy tests.
+
+CI runs Mocha once per Node version. Node 24 collects coverage and
+publishes a job summary with missed lines. The seven-day artifact contains
+`gate.json`, `coverage-final.json` and `lcov.info` from `coverage/`.
+PRs compare against the merge base, pushes against the previous tip,
+and clean local or manual runs against the first parent. A root commit
+counts all production lines. Local edits compare against HEAD.
